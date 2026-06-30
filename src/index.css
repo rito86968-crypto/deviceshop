@@ -1,0 +1,261 @@
+body {
+  background-image: url("/background-image@2x.png");
+  background-color: #F3F4F6;
+  background-size: contain;
+  background-position: top;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+
+p {
+  height: auto;
+  padding: 0;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #8A8F9A;
+  font-weight: 600;
+}
+
+h2 {
+  height: auto;
+  padding: 0;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 1.3rem;
+  color: #1D1D1F;
+}
+
+.title1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 40px;
+  font-weight: 700;
+  font-size: 1.5rem;
+  font-family: "Inter", sans-serif;
+  color: #FFFFFF;
+  gap: 20px;
+}
+
+.title2 {
+  font-size: 1rem;
+  border-radius: 30px;
+  background-color: #1D1D1F;
+  padding: 4px 12px;
+}
+
+.shop {
+  display: flex;
+  margin: 0 40px 0 40px;
+  background-color: #FFFFFF;
+  box-shadow: 0px 4px 4px -1px rgba(17, 23, 41, 0.05);
+  border-top-left-radius: 32px;
+  border-bottom-left-radius: 32px;
+  border-top-right-radius: 32px;
+  border-bottom-right-radius: 32px;
+}
+
+.leftside {
+  background-color: #E5E7EA;
+  width: 50%;
+  border-top-left-radius: 32px;
+  border-bottom-left-radius: 32px;
+}
+
+.products {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px
+}
+
+.iphone,
+.applewatch,
+.mac {
+  display: flex;
+  gap: 30px;
+}
+
+.iphoneInfo,
+.watchInfo,
+.macInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: auto;
+  flex: 1;
+}
+
+.images {
+  display: block;
+  background-color: #FFFFFF;
+  padding: 10px;
+  border-radius: 20px;
+  height: 100px;
+  width: 100px;
+  object-fit: contain;
+  border: #989899 1px;
+}
+
+.infoEstructure {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stockInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.stockEstructure {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.buttonsClose {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.coupon {
+  display: flex;
+  margin: 24px 32px 24px 32px;
+  gap: 8px;
+}
+
+.code {
+  font-family: "Inter", sans-serif;
+  padding: 16px;
+  background-color: #ffff;
+  border: #989899 1px;
+  color: #8A8F9A;
+  border-radius: 10px;
+  outline: 0;
+  font-size: 1rem;
+  width: 80%;
+}
+
+.button2 {
+  font-family: "Inter", sans-serif;
+  padding: 16px;
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 10px;
+  outline: 0;
+  font-size: 1rem;
+  width: 20%;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.bar {
+  margin: 24px 32px 24px 32px;
+  color: #d2d4d8;
+}
+
+.sum {
+  display: flex;
+  flex-direction: column;
+}
+
+.counts {
+  display: flex;
+  flex-direction: column;
+  margin: 0 32px 0 32px;
+  gap: 12px;
+}
+
+.subTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tax {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.rightside {
+  background-color: #ffffff;
+  width: 50%;
+  border-top-right-radius: 32px;
+  border-bottom-right-radius: 32px;
+}
+
+.information {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact {
+  margin-bottom: 32px;
+}
+
+.name {
+  margin: 12px 0 28px 0;
+  padding: 26px;
+  border: none;
+  outline: none;
+  background-color: #E5E7EA;
+  border-radius: 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #8A8F9A;
+  font-weight: 500;
+  width: 95%;
+}
+
+.extraInfo {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.country,
+.postal {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+.name2 {
+  margin: 12px 0 28px 0;
+  padding: 26px;
+  border: none;
+  outline: none;
+  background-color: #E5E7EA;
+  border-radius: 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #8A8F9A;
+  font-weight: 500;
+}
+
+.button3 {
+  font-family: "Inter", sans-serif;
+  padding: 16px;
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 10px;
+  outline: 0;
+  font-size: 1rem;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+}
